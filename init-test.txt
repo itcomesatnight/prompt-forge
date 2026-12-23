@@ -1,2 +1,3 @@
 hello init
  2
+line3 capture
